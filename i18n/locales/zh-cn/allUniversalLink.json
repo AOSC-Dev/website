@@ -201,7 +201,7 @@
     },
     "mascot": {
       "title": ["社区吉祥物"],
-      "url": "/mascot"
+      "url": "https://mascots.aosc.io"
     },
     "paste": {
       "title": ["公共粘贴板", "使用公共剪贴板"],
@@ -231,18 +231,6 @@
   "telegramStickers": {
     "title": ["Telegram 贴图包"],
     "url": "https://t.me/addstickers/AnAnTongTong"
-  },
-  "mascotsTexture": {
-    "title": ["贴图包素材"],
-    "url": "https://repo.aosc.io/mascots/zhaxia-stickers-v1.zip"
-  },
-  "antongMascotsCharacterSheet": {
-    "title": ["下载设定稿"],
-    "url": "https://repo.aosc.io/mascots/mascots.zip"
-  },
-  "fumoMascotsCharacterSheetDownload": {
-    "title": ["下载设定稿"],
-    "url": "https://repo.aosc.io/mascots/fumo.zip"
   },
   "tysonTan": {
     "title": ["https://tysontan.com"],
