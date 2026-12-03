@@ -294,7 +294,7 @@
             "title": [
                 "Mascots"
             ],
-            "url": "/mascot"
+            "url": "https://mascots.aosc.io"
         },
         "paste": {
             "title": [
@@ -339,24 +339,6 @@
             "Telegram Stickers"
         ],
         "url": "https://t.me/addstickers/AnAnTongTong"
-    },
-    "mascotsTexture": {
-        "title": [
-            "Originals"
-        ],
-        "url": "https://repo.aosc.io/mascots/zhaxia-stickers-v1.zip"
-    },
-    "antongMascotsCharacterSheet": {
-        "title": [
-            "Character Sheets"
-        ],
-        "url": "https://repo.aosc.io/mascots/mascots.zip"
-    },
-    "fumoMascotsCharacterSheetDownload": {
-        "title": [
-            "Design Sheets"
-        ],
-        "url": "https://repo.aosc.io/mascots/fumo.zip"
     },
     "tysonTan": {
         "title": [
